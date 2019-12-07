@@ -2,7 +2,7 @@ If you want to configure any file which need to keep a watch of file.
 
 You can add the full path in variable file_watcher_path.  
 
-cat fwr.playbook 
+**cat fwr.playbook**  
 ```
 ---
 - hosts: localhost
@@ -13,7 +13,7 @@ cat fwr.playbook
     - hemanth22.filewatcher
 ```
 
-Output: 
+**Output:** 
 
 ```
 $ ansible-playbook fwr.playbook -v
