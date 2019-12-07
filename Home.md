@@ -6,7 +6,7 @@ To use this role, first you to need to install filewatcher job role.
 
 After installing ansible roles execute below playbook.  
 
-cat fwr.playbook  
+cat # fwr.playbook  
 ```
 ---
 - hosts: localhost
