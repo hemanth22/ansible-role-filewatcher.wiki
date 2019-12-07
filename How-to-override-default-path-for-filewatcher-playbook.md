@@ -8,7 +8,8 @@ You can add the full path in variable file_watcher_path.
 - hosts: localhost
   become: yes
   vars:
-    file_watcher_path: /home/bhemanth/Desktop/hemanth.dat
+    file_watcher_path: /home/bhemanth/Desktop/hemanh.dat
+    max_run_time: 2
   roles:
     - hemanth22.filewatcher
 ```
